@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Page background */
+body {
+  background: linear-gradient(135deg, #1f2933, #3b82f6);
+  color: #111827;
+}
+
+/* Header and navigation */
+.site-header {
+  background-color: rgba(15, 23, 42, 0.9);
+  color: #f9fafb;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-header h1 {
+  font-size: 24px;
+}
+
+nav .nav-link {
+  color: #e5e7eb;
+  margin-left: 15px;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+nav .nav-link:hover,
+nav .nav-link.active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Content container */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* White cards */
+.card {
+  background-color: #f9fafb;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover animation (also enhanced by jQuery) */
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Photo and bio layout */
+.card .photo-box {
+  float: left;
+  margin-right: 20px;
+}
+
+.card .photo-box img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #2563eb;
+}
+
+.card .info-box {
+  overflow: hidden;
+}
+
+/* Headings and lists */
+h2 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.details-list {
+  list-style-type: none;
+  margin-top: 5px;
+}
+
+.details-list li {
+  margin-bottom: 5px;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 10px 0 20px;
+  color: #e5e7eb;
+  font-size: 14px;
+}
